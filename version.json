@@ -1,6 +1,6 @@
 {
-  "versionCode": 65,
-  "versionName": "1.6.17",
+  "versionCode": 72,
+  "versionName": "1.6.24",
   "url": "https://github.com/Skyv2flyconnect/v2fly-updates/releases/latest/download/V2FlyConnect.apk",
-  "notes": "ظاهر جمع‌وجورتر پیام‌های پایین صفحه"
+  "notes": "تغییر در بخش کانفیگ‌ها و رفع بعضی از باگ‌ها"
 }
